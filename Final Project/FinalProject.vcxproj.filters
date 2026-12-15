@@ -1,0 +1,286 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{7851335b-2f3a-4a6b-b8f2-5867d1eca771}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{0e0b9742-5338-43a0-aa2b-83b8d1b138ba}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Text Files">
+      <UniqueIdentifier>{82a56fc1-cd84-483f-8adf-19f5392279c9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameObjects">
+      <UniqueIdentifier>{cb9280d9-c948-4bcc-9dc4-bb1afe7c714e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Utility">
+      <UniqueIdentifier>{782730ca-ea6a-4869-92b6-fff5e707cd12}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\GameObjects">
+      <UniqueIdentifier>{4a3b51ac-496a-4ce9-aca5-f64be3c215c3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Utility">
+      <UniqueIdentifier>{84cc0fc4-fdd4-4f2a-a0ee-ecddcb5f8625}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Game">
+      <UniqueIdentifier>{f79011bb-1d40-44e0-a566-99cc2b818ef4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Game\InputHandler">
+      <UniqueIdentifier>{a7f2f1f2-5a51-47d1-9b31-5a3cedfcc012}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Text Files\Menus">
+      <UniqueIdentifier>{4632cf78-2798-4ce2-9beb-3a20f8816daa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Text Files\Scenes">
+      <UniqueIdentifier>{fe6a89e8-ca74-42a4-9a55-7dda24d334a6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Text Files\Commands">
+      <UniqueIdentifier>{6c23d9b0-ff0c-428b-91d5-139a2093e3b7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\GameObjects\Characters">
+      <UniqueIdentifier>{3d41740a-74b0-4ea7-8b63-ae87635a9b32}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameObjects\Characters">
+      <UniqueIdentifier>{283b7d6f-52b7-4713-9685-8a1c10a6479f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\GameObjects\Items">
+      <UniqueIdentifier>{1d313b59-05f6-4247-a1e7-9d8c2c76bee2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameObjects\Items">
+      <UniqueIdentifier>{a0b65684-8d61-4071-b11b-6f2642bb9fd7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Game">
+      <UniqueIdentifier>{59e1f6b1-713e-4243-b41b-b261ed62696d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Game\InputHandlers">
+      <UniqueIdentifier>{3513177c-a005-4963-9a2b-64bfa42c8e07}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Game\InputHandlers\InputTypes">
+      <UniqueIdentifier>{921dbfc7-f89a-4c01-9a51-c52b9c79ad3e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameObjectsLib">
+      <UniqueIdentifier>{a8a83ea7-f94b-4cc0-b24e-bda35d86860b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\GameObjectsLib">
+      <UniqueIdentifier>{fa67a67c-e18d-4873-a705-1f163a17d4f5}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="Level.cpp">
+      <Filter>Source Files\GameObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="Scene.cpp">
+      <Filter>Source Files\GameObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="FileTools.cpp">
+      <Filter>Source Files\Utility</Filter>
+    </ClCompile>
+    <ClCompile Include="StringTools.cpp">
+      <Filter>Source Files\Utility</Filter>
+    </ClCompile>
+    <ClCompile Include="InputHandler.cpp">
+      <Filter>Source Files\Game\InputHandler</Filter>
+    </ClCompile>
+    <ClCompile Include="Player.cpp">
+      <Filter>Source Files\GameObjects\Characters</Filter>
+    </ClCompile>
+    <ClCompile Include="Character.cpp">
+      <Filter>Source Files\GameObjects\Characters</Filter>
+    </ClCompile>
+    <ClCompile Include="Enemy.cpp">
+      <Filter>Source Files\GameObjects\Characters</Filter>
+    </ClCompile>
+    <ClCompile Include="Townsfolk.cpp">
+      <Filter>Source Files\GameObjects\Characters</Filter>
+    </ClCompile>
+    <ClCompile Include="Item.cpp">
+      <Filter>Source Files\GameObjects\Items</Filter>
+    </ClCompile>
+    <ClCompile Include="Weapon.cpp">
+      <Filter>Source Files\GameObjects\Items</Filter>
+    </ClCompile>
+    <ClCompile Include="Consumable.cpp">
+      <Filter>Source Files\GameObjects\Items</Filter>
+    </ClCompile>
+    <ClCompile Include="LightSource.cpp">
+      <Filter>Source Files\GameObjects\Items</Filter>
+    </ClCompile>
+    <ClCompile Include="Container.cpp">
+      <Filter>Source Files\GameObjects\Items</Filter>
+    </ClCompile>
+    <ClCompile Include="VocabDictionary.cpp">
+      <Filter>Source Files\Game\InputHandler</Filter>
+    </ClCompile>
+    <ClCompile Include="Game.cpp">
+      <Filter>Source Files\Game</Filter>
+    </ClCompile>
+    <ClCompile Include="WeaponsLib.cpp">
+      <Filter>Source Files\GameObjectsLib</Filter>
+    </ClCompile>
+    <ClCompile Include="Direction.cpp">
+      <Filter>Source Files\Game\InputHandler</Filter>
+    </ClCompile>
+    <ClCompile Include="ScenesLib.cpp">
+      <Filter>Source Files\GameObjectsLib</Filter>
+    </ClCompile>
+    <ClCompile Include="NotesLib.cpp">
+      <Filter>Source Files\GameObjectsLib</Filter>
+    </ClCompile>
+    <ClCompile Include="LightSourcesLib.cpp">
+      <Filter>Source Files\GameObjectsLib</Filter>
+    </ClCompile>
+    <ClCompile Include="LevelsLib.cpp">
+      <Filter>Source Files\GameObjectsLib</Filter>
+    </ClCompile>
+    <ClCompile Include="Action.cpp">
+      <Filter>Source Files\Game\InputHandler</Filter>
+    </ClCompile>
+    <ClCompile Include="Command.cpp">
+      <Filter>Source Files\Game\InputHandler</Filter>
+    </ClCompile>
+    <ClCompile Include="Decision.cpp">
+      <Filter>Source Files\Game\InputHandler</Filter>
+    </ClCompile>
+    <ClCompile Include="Note.cpp">
+      <Filter>Source Files\Game\InputHandler</Filter>
+    </ClCompile>
+    <ClCompile Include="EnemiesLib.cpp">
+      <Filter>Source Files\GameObjectsLib</Filter>
+    </ClCompile>
+    <ClCompile Include="ContainersLib.cpp">
+      <Filter>Source Files\GameObjectsLib</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="README.md" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="menus\newgame_menu.txt">
+      <Filter>Text Files\Menus</Filter>
+    </Text>
+    <Text Include="scenes\game_scenes.txt">
+      <Filter>Text Files\Scenes</Filter>
+    </Text>
+    <Text Include="scenes\unique_scenes.txt">
+      <Filter>Text Files\Scenes</Filter>
+    </Text>
+    <Text Include="vocabulary.txt">
+      <Filter>Text Files\Commands</Filter>
+    </Text>
+    <Text Include="remarks.txt">
+      <Filter>Text Files\Commands</Filter>
+    </Text>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="GameObject.hpp">
+      <Filter>Header Files\GameObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="Level.hpp">
+      <Filter>Header Files\GameObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="Scene.hpp">
+      <Filter>Header Files\GameObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="StringTools.hpp">
+      <Filter>Header Files\Utility</Filter>
+    </ClInclude>
+    <ClInclude Include="FileTools.hpp">
+      <Filter>Header Files\Utility</Filter>
+    </ClInclude>
+    <ClInclude Include="Character.hpp">
+      <Filter>Header Files\GameObjects\Characters</Filter>
+    </ClInclude>
+    <ClInclude Include="Player.hpp">
+      <Filter>Header Files\GameObjects\Characters</Filter>
+    </ClInclude>
+    <ClInclude Include="TownsFolk.hpp">
+      <Filter>Header Files\GameObjects\Characters</Filter>
+    </ClInclude>
+    <ClInclude Include="Enemy.hpp">
+      <Filter>Header Files\GameObjects\Characters</Filter>
+    </ClInclude>
+    <ClInclude Include="Item.hpp">
+      <Filter>Header Files\GameObjects\Items</Filter>
+    </ClInclude>
+    <ClInclude Include="Weapon.hpp">
+      <Filter>Header Files\GameObjects\Items</Filter>
+    </ClInclude>
+    <ClInclude Include="Consumable.hpp">
+      <Filter>Header Files\GameObjects\Items</Filter>
+    </ClInclude>
+    <ClInclude Include="LightSource.hpp">
+      <Filter>Header Files\GameObjects\Items</Filter>
+    </ClInclude>
+    <ClInclude Include="Container.hpp">
+      <Filter>Header Files\GameObjects\Items</Filter>
+    </ClInclude>
+    <ClInclude Include="Command.hpp">
+      <Filter>Header Files\Game\InputHandlers\InputTypes</Filter>
+    </ClInclude>
+    <ClInclude Include="Action.hpp">
+      <Filter>Header Files\Game\InputHandlers\InputTypes</Filter>
+    </ClInclude>
+    <ClInclude Include="Result.hpp">
+      <Filter>Header Files\Game\InputHandlers</Filter>
+    </ClInclude>
+    <ClInclude Include="InputError.hpp">
+      <Filter>Header Files\Game\InputHandlers</Filter>
+    </ClInclude>
+    <ClInclude Include="InputHandler.hpp">
+      <Filter>Header Files\Game\InputHandlers</Filter>
+    </ClInclude>
+    <ClInclude Include="VocabDictionary.hpp">
+      <Filter>Header Files\Game\InputHandlers</Filter>
+    </ClInclude>
+    <ClInclude Include="Game.hpp">
+      <Filter>Header Files\Game</Filter>
+    </ClInclude>
+    <ClInclude Include="EnumParser.hpp">
+      <Filter>Header Files\Utility</Filter>
+    </ClInclude>
+    <ClInclude Include="InputType.hpp">
+      <Filter>Header Files\Game\InputHandlers\InputTypes</Filter>
+    </ClInclude>
+    <ClInclude Include="WeaponsLib.hpp">
+      <Filter>Header Files\GameObjectsLib</Filter>
+    </ClInclude>
+    <ClInclude Include="Direction.hpp">
+      <Filter>Header Files\Game\InputHandlers\InputTypes</Filter>
+    </ClInclude>
+    <ClInclude Include="Decision.hpp">
+      <Filter>Header Files\Game\InputHandlers\InputTypes</Filter>
+    </ClInclude>
+    <ClInclude Include="ScenesLib.hpp">
+      <Filter>Header Files\GameObjectsLib</Filter>
+    </ClInclude>
+    <ClInclude Include="NotesLib.hpp">
+      <Filter>Header Files\GameObjectsLib</Filter>
+    </ClInclude>
+    <ClInclude Include="LightSourcesLib.hpp">
+      <Filter>Header Files\GameObjectsLib</Filter>
+    </ClInclude>
+    <ClInclude Include="LevelsLib.hpp">
+      <Filter>Header Files\GameObjectsLib</Filter>
+    </ClInclude>
+    <ClInclude Include="CluesLib.hpp">
+      <Filter>Header Files\GameObjectsLib</Filter>
+    </ClInclude>
+    <ClInclude Include="Note.hpp">
+      <Filter>Header Files\Game\InputHandlers</Filter>
+    </ClInclude>
+    <ClInclude Include="EnemiesLib.hpp">
+      <Filter>Header Files\GameObjectsLib</Filter>
+    </ClInclude>
+    <ClInclude Include="ContainersLib.hpp">
+      <Filter>Header Files\GameObjectsLib</Filter>
+    </ClInclude>
+    <ClInclude Include="ExitSetting.hpp">
+      <Filter>Header Files\GameObjects</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

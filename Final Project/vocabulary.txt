@@ -1,0 +1,45 @@
+# ----- COMMANDS -----
+COMMAND|help|h,?,about
+COMMAND|inventory|i,inv
+COMMAND|restart|
+COMMAND|quit|exit,leave,end
+COMMAND|map|
+COMMAND|location|area,room,scene
+
+# ----- ACTIONS -----
+ACTION|go|walk,move,travel,venture,continue,run
+ACTION|take|get,grab,pickup
+ACTION|drop|discard,toss,remove
+ACTION|inspect|examine,look,view,read,study
+ACTION|search|rummage,scan
+ACTION|use|apply,consume,drink
+ACTION|open|unseal
+ACTION|close|shut
+ACTION|talk|speak,chat,ask,consult
+ACTION|attack|hit,strike,fight
+ACTION|flee|run,retreat,withdraw
+
+# ---- DECISIONS ----
+DECISION|yes|ye,yeah,yep
+DECISION|no|nah,nope
+
+# ----- FILLERS (recognized and ignored) -----
+FILLER|the|
+FILLER|a|
+FILLER|an|
+FILLER|at|
+FILLER|with|
+FILLER|on|
+FILLER|in|
+FILLER|into|
+FILLER|from|
+FILLER|to|
+FILLER|through|
+FILLER|under|
+FILLER|over|
+FILLER|not|
+FILLER|don't|
+FILLER|dont|
+FILLER|never|
+FILLER|that|
+FILLER|or|

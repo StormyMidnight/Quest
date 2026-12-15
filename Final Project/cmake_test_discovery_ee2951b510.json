@@ -1,0 +1,553 @@
+{
+  "tests": 101,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "InputHandlerTests",
+      "tests": 4,
+      "testsuite": [
+        {
+          "name": "NormalizeInput_ConvertsToLowercase",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\InputHandlerTests.cpp",
+          "line": 23
+        },
+        {
+          "name": "NormalizeInput_IgnoresExtraWhitespace",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\InputHandlerTests.cpp",
+          "line": 34
+        },
+        {
+          "name": "NormalizeInput_EmptyString_ReturnsEmpty",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\InputHandlerTests.cpp",
+          "line": 45
+        },
+        {
+          "name": "ParsedInput_EmptyInput_ReturnsError",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\InputHandlerTests.cpp",
+          "line": 55
+        }
+      ]
+    },
+    {
+      "name": "ParsedInputTest",
+      "tests": 11,
+      "testsuite": [
+        {
+          "name": "ActionInput_UnknownAction_ReturnsError",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\InputHandlerTests.cpp",
+          "line": 71
+        },
+        {
+          "name": "ActionInput_MissingContext_ReturnsError",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\InputHandlerTests.cpp",
+          "line": 83
+        },
+        {
+          "name": "ActionInput_Direction_ReturnsCorrectAction",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\InputHandlerTests.cpp",
+          "line": 95
+        },
+        {
+          "name": "ActionInput_Take_ReturnsCorrectAction",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\InputHandlerTests.cpp",
+          "line": 110
+        },
+        {
+          "name": "ActionInput_Take_IgnoresFiller",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\InputHandlerTests.cpp",
+          "line": 125
+        },
+        {
+          "name": "ActionInput_Take_UsesFirstValidWord",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\InputHandlerTests.cpp",
+          "line": 140
+        },
+        {
+          "name": "ActionInput_Drop_ReturnsCorrectAction",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\InputHandlerTests.cpp",
+          "line": 155
+        },
+        {
+          "name": "ActionInput_Inspect_ReturnsCorrectAction",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\InputHandlerTests.cpp",
+          "line": 170
+        },
+        {
+          "name": "ActionInput_Search_NoActionContextRequired",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\InputHandlerTests.cpp",
+          "line": 185
+        },
+        {
+          "name": "ActionInput_Talk_ReturnsCorrectAction",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\InputHandlerTests.cpp",
+          "line": 199
+        },
+        {
+          "name": "CommandInput_Inventory_RecognizesAlias",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\InputHandlerTests.cpp",
+          "line": 216
+        }
+      ]
+    },
+    {
+      "name": "ContainerTest",
+      "tests": 9,
+      "testsuite": [
+        {
+          "name": "Describe_Closed_ReturnsExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\ContainerTests.cpp",
+          "line": 30
+        },
+        {
+          "name": "Describe_Empty_ReturnsExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\ContainerTests.cpp",
+          "line": 35
+        },
+        {
+          "name": "Describe_HasContents_ReturnsExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\ContainerTests.cpp",
+          "line": 52
+        },
+        {
+          "name": "Take_NotOpen_ReturnsNull",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\ContainerTests.cpp",
+          "line": 64
+        },
+        {
+          "name": "Take_EmptyId_ReturnsNull",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\ContainerTests.cpp",
+          "line": 71
+        },
+        {
+          "name": "Take_MissingItemId_ReturnsNull",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\ContainerTests.cpp",
+          "line": 79
+        },
+        {
+          "name": "Take_ExistingItem_TransfersOwnership",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\ContainerTests.cpp",
+          "line": 87
+        },
+        {
+          "name": "Put_NewItem_AddsContents",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\ContainerTests.cpp",
+          "line": 105
+        },
+        {
+          "name": "Contents_IgnoresClosedState",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\ContainerTests.cpp",
+          "line": 119
+        }
+      ]
+    },
+    {
+      "name": "ConsumableTest",
+      "tests": 5,
+      "testsuite": [
+        {
+          "name": "Use_ReusingConsumedFails_MatchesExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\ConsumablesTests.cpp",
+          "line": 35
+        },
+        {
+          "name": "Use_AtMaxHealthFails_MatchesExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\ConsumablesTests.cpp",
+          "line": 49
+        },
+        {
+          "name": "Use_FullyConsumedLeavesNothingSuccess_MatchesExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\ConsumablesTests.cpp",
+          "line": 69
+        },
+        {
+          "name": "Use_PartiallyConsumedLeavesRemainderSuccess_MatchesExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\ConsumablesTests.cpp",
+          "line": 82
+        },
+        {
+          "name": "Use_PartiallyUsedAtMaxHealthPreservesRemainderSuccess_MatchesExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\ConsumablesTests.cpp",
+          "line": 95
+        }
+      ]
+    },
+    {
+      "name": "PlayerTest",
+      "tests": 26,
+      "testsuite": [
+        {
+          "name": "Move_UninitializedLocationFail_MatchesExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\PlayerTests.cpp",
+          "line": 95
+        },
+        {
+          "name": "Move_InvalidExitFail_MatchesExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\PlayerTests.cpp",
+          "line": 102
+        },
+        {
+          "name": "Move_LocationChangesSuccess_MatchesExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\PlayerTests.cpp",
+          "line": 113
+        },
+        {
+          "name": "Take_UninitializedLocationFail_MatchesExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\PlayerTests.cpp",
+          "line": 128
+        },
+        {
+          "name": "Take_MissingItemFail_MatchesExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\PlayerTests.cpp",
+          "line": 135
+        },
+        {
+          "name": "Take_DarkSceneFail_MatchesExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\PlayerTests.cpp",
+          "line": 148
+        },
+        {
+          "name": "Take_NotTakeableFail_MatchesExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\PlayerTests.cpp",
+          "line": 164
+        },
+        {
+          "name": "Take_ItemTransferedToInventorySuccess_MatchesExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\PlayerTests.cpp",
+          "line": 178
+        },
+        {
+          "name": "Drop_UninitializedLocationFail_MatchesExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\PlayerTests.cpp",
+          "line": 195
+        },
+        {
+          "name": "Drop_MissingItemFail_MatchesExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\PlayerTests.cpp",
+          "line": 203
+        },
+        {
+          "name": "Drop_NotDroppableFail_MatchesExpected",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\PlayerTests.cpp",
+          "line": 216
+        },
+        {
+          "name": "Drop_ItemTransferedToSceneSuccess_MatchesExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\PlayerTests.cpp",
+          "line": 230
+        },
+        {
+          "name": "Drop_DarkSceneSuccess_MatchesExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\PlayerTests.cpp",
+          "line": 246
+        },
+        {
+          "name": "Inspect_UninitializedLocationFail_MatchesExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\PlayerTests.cpp",
+          "line": 265
+        },
+        {
+          "name": "Inspect_MissingItemFail_MatchesExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\PlayerTests.cpp",
+          "line": 273
+        },
+        {
+          "name": "Inspect_DarkSceneFail_MatchesExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\PlayerTests.cpp",
+          "line": 287
+        },
+        {
+          "name": "Inspect_ItemInInventorySuccess_MatchesExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\PlayerTests.cpp",
+          "line": 303
+        },
+        {
+          "name": "Inspect_ItemInSceneSuccess_MatchesExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\PlayerTests.cpp",
+          "line": 320
+        },
+        {
+          "name": "Attack_UnitializedLocationFail_MatchesExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\PlayerTests.cpp",
+          "line": 339
+        },
+        {
+          "name": "Attack_DarkSceneFail_MatchesExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\PlayerTests.cpp",
+          "line": 347
+        },
+        {
+          "name": "Attack_MissingCharacterFail_MatchesExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\PlayerTests.cpp",
+          "line": 363
+        },
+        {
+          "name": "Attack_AttackingYourselfFail_MatchesExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\PlayerTests.cpp",
+          "line": 376
+        },
+        {
+          "name": "Attack_AttackingTownsfolkFail_MatchesExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\PlayerTests.cpp",
+          "line": 387
+        },
+        {
+          "name": "Attack_ZeroDamageFail_MatchesExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\PlayerTests.cpp",
+          "line": 398
+        },
+        {
+          "name": "Attack_DeadEnemyFail_MatchesExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\PlayerTests.cpp",
+          "line": 412
+        },
+        {
+          "name": "Attack_Success_MatchesExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\PlayerTests.cpp",
+          "line": 430
+        }
+      ]
+    },
+    {
+      "name": "SceneTest",
+      "tests": 28,
+      "testsuite": [
+        {
+          "name": "Describe_Empty_MatchesExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\SceneTests.cpp",
+          "line": 87
+        },
+        {
+          "name": "Describe_Dark_MatchesExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\SceneTests.cpp",
+          "line": 96
+        },
+        {
+          "name": "Describe_Items_MatchesExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\SceneTests.cpp",
+          "line": 106
+        },
+        {
+          "name": "Describe_AliveTownsfolk_MatchesExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\SceneTests.cpp",
+          "line": 119
+        },
+        {
+          "name": "Describe_DeadTownsfolk_MatchesExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\SceneTests.cpp",
+          "line": 131
+        },
+        {
+          "name": "Describe_AliveEnemy_MatchesExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\SceneTests.cpp",
+          "line": 145
+        },
+        {
+          "name": "Describe_DeadEnemy_MatchesExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\SceneTests.cpp",
+          "line": 157
+        },
+        {
+          "name": "Describe_IgnoresPlayer_MatchesExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\SceneTests.cpp",
+          "line": 171
+        },
+        {
+          "name": "Describe_Exits_ListsDirections",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\SceneTests.cpp",
+          "line": 181
+        },
+        {
+          "name": "Exit_NoExit_ReturnsNull",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\SceneTests.cpp",
+          "line": 198
+        },
+        {
+          "name": "SetExit_ConnectedScene_ReturnsTarget",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\SceneTests.cpp",
+          "line": 205
+        },
+        {
+          "name": "SetExit_SameDirection_OverwritesTarget",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\SceneTests.cpp",
+          "line": 214
+        },
+        {
+          "name": "Exits_MultipleDirections_ReturnsAllExits",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\SceneTests.cpp",
+          "line": 225
+        },
+        {
+          "name": "FindItem_NoItem_ReturnsNull",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\SceneTests.cpp",
+          "line": 240
+        },
+        {
+          "name": "AddItem_FindItem_ReturnsItem",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\SceneTests.cpp",
+          "line": 247
+        },
+        {
+          "name": "RemoveItem_MissingItem_ReturnsNull",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\SceneTests.cpp",
+          "line": 258
+        },
+        {
+          "name": "RemoveItem_ExistingItem_TransfersOwnership",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\SceneTests.cpp",
+          "line": 267
+        },
+        {
+          "name": "FindCharacter_NoCharacter_ReturnsNull",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\SceneTests.cpp",
+          "line": 283
+        },
+        {
+          "name": "AddCharacter_FindCharacter_ReturnsCharacter",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\SceneTests.cpp",
+          "line": 290
+        },
+        {
+          "name": "Characters_MultipleCharacters_ReturnsAllCharacters",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\SceneTests.cpp",
+          "line": 301
+        },
+        {
+          "name": "RemoveCharacter_ExistingCharacter_RemovesCharacter",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\SceneTests.cpp",
+          "line": 314
+        },
+        {
+          "name": "RemoveCharacter_MissingCharacter_KeepsOtherCharacters",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\SceneTests.cpp",
+          "line": 324
+        },
+        {
+          "name": "DarkByDefault_NotSet_ReturnsFalse",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\SceneTests.cpp",
+          "line": 336
+        },
+        {
+          "name": "SetDark_NoLightSource_ReturnsTrue",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\SceneTests.cpp",
+          "line": 342
+        },
+        {
+          "name": "IsDark_UnlitLightSource_ReturnsTrue",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\SceneTests.cpp",
+          "line": 355
+        },
+        {
+          "name": "IsDark_LitLightSource_ReturnsFalse",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\SceneTests.cpp",
+          "line": 370
+        },
+        {
+          "name": "IsDark_ExtinguishedLightSource_ReturnsTrue",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\SceneTests.cpp",
+          "line": 387
+        },
+        {
+          "name": "IsDark_LitScene_ReturnsFalse",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\SceneTests.cpp",
+          "line": 404
+        }
+      ]
+    },
+    {
+      "name": "OracleTest",
+      "tests": 18,
+      "testsuite": [
+        {
+          "name": "Greeting_NoModelCalls_MatchesExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\OracleTests.cpp",
+          "line": 184
+        },
+        {
+          "name": "Farewell_MatchesExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\OracleTests.cpp",
+          "line": 195
+        },
+        {
+          "name": "Consult_AnyAnswer_WrappedAsOracleSpeech",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\OracleTests.cpp",
+          "line": 204
+        },
+        {
+          "name": "Consult_WhoAreYou_MatchesExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\OracleTests.cpp",
+          "line": 214
+        },
+        {
+          "name": "Consult_WhereAmI_DescribesCurrentScene",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\OracleTests.cpp",
+          "line": 221
+        },
+        {
+          "name": "Consult_InventoryEmpty_MatchesExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\OracleTests.cpp",
+          "line": 231
+        },
+        {
+          "name": "Consult_Inventory_MatchesExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\OracleTests.cpp",
+          "line": 241
+        },
+        {
+          "name": "Consult_Health_MatchesExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\OracleTests.cpp",
+          "line": 250
+        },
+        {
+          "name": "Consult_WhereIsItem_MatchesExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\OracleTests.cpp",
+          "line": 261
+        },
+        {
+          "name": "Consult_WhatIsItem_DescribesItem",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\OracleTests.cpp",
+          "line": 270
+        },
+        {
+          "name": "Consult_WhereIsScene_ReturnsRoute",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\OracleTests.cpp",
+          "line": 277
+        },
+        {
+          "name": "Consult_WhereIsEnemy_DescribesEnemy",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\OracleTests.cpp",
+          "line": 285
+        },
+        {
+          "name": "Consult_HowToDefeatEnemy_DescribesFoe",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\OracleTests.cpp",
+          "line": 293
+        },
+        {
+          "name": "Consult_HowToDefeatEnemyInDarkScene_WarnsAboutDarkness",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\OracleTests.cpp",
+          "line": 302
+        },
+        {
+          "name": "Consult_Hint_RecommendsLightSource",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\OracleTests.cpp",
+          "line": 311
+        },
+        {
+          "name": "Consult_UnknownQuestion_ReturnsFallback",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\OracleTests.cpp",
+          "line": 323
+        },
+        {
+          "name": "Consult_EmptyQuestion_ReturnsFallback",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\OracleTests.cpp",
+          "line": 330
+        },
+        {
+          "name": "Forget_StillAnswers_MatchesExpectedString",
+          "file": "C:\\Users\\ronal\\OneDrive\\Desktop\\School\\Principles of Comp Programming\\src\\FinalProject\\FinalProject\\QuestTests\\OracleTests.cpp",
+          "line": 339
+        }
+      ]
+    }
+  ]
+}
